@@ -8,9 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Santa_Catarina%2C_BR-0d1117?style=flat-square&logo=googlemaps&logoColor=00d9a5" />
-  <img src="https://img.shields.io/badge/status-building_PayFlow-00d9a5?style=flat-square" />
-  <img src="https://komarev.com/ghpvc/?username=kaykdev-eng&style=flat-square&color=00d9a5&label=views" />
-</p>
+  <img src="https://img.shields.io/badge/status-building_PayFlow-00d9a5?style=flat-square" /></p>
 
 ---
 
