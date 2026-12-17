@@ -51,8 +51,10 @@ public class Kayk {
 
 ### `$ git log --graph`
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaykdev-eng&bg_color=0d1117&color=00d9a5&line=00d9a5&point=ffffff&area=true&area_color=00d9a5&hide_border=true" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaykdev-eng/kaykdev-eng/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kaykdev-eng/kaykdev-eng/output/github-snake.svg" />
+  <img alt="snake eating contributions" src="https://raw.githubusercontent.com/kaykdev-eng/kaykdev-eng/output/github-snake-dark.svg" width="100%" />
+</picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9a5,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
