@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00d9a5&height=200&section=header&text=Kayk%20Magalh%C3%A3es&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Backend%20Developer%20%E2%80%A2%20Java%20%26%20Spring&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+<img src="assets/header.svg" width="100%" />
 
 <p align="center">
   <a href="https://github.com/kaykdev-eng">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00D9A5&center=true&vCenter=true&width=560&lines=%3E+building+APIs+with+Java+%2B+Spring+Boot;%3E+event-driven+systems+with+Kafka;%3E+transactions%2C+idempotency+%26+outbox;%3E+always+learning%2C+one+commit+at+a+time+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="assets/typing.svg" alt="Typing SVG" />
   </a>
 </p>
 
@@ -34,7 +34,7 @@ public class Kayk {
 ### `$ ls ./stack`
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,kafka,docker,maven,git,github,idea,postman&theme=dark" />
+  <img src="assets/stack.svg" />
 </p>
 
 ### `$ ls ./projects --featured`
@@ -55,4 +55,4 @@ public class Kayk {
   <img alt="snake eating contributions" src="https://raw.githubusercontent.com/kaykdev-eng/kaykdev-eng/output/github-snake-dark.svg" width="100%" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9a5,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" />
